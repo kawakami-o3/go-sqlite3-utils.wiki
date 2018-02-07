@@ -1,3 +1,8 @@
+* statFilter -> xFilter(モジュール登録で呼び方変わる?)
+  * statNext -> xNext
+    * statDecodePage
+      * getLocalPayload
+
 ```c
 static void getLocalPayload(
   int nUsable,                    /* Usable bytes per page */
